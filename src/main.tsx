@@ -8,9 +8,10 @@ import {
   createRouter,
 } from '@tanstack/react-router'
 import { TanStackRouterDevtools } from '@tanstack/react-router-devtools'
-import TanStackQueryDemo from './routes/demo.tanstack-query.tsx'
 import FormSimpleDemo from './routes/demo.form.simple.tsx'
 import FormAddressDemo from './routes/demo.form.address.tsx'
+import TanStackQueryDemo from './routes/demo.tanstack-query.tsx'
+import TableDemo from './routes/demo.table.tsx'
 
 import Header from './components/Header'
 
@@ -39,9 +40,10 @@ const indexRoute = createRoute({
 
 const routeTree = rootRoute.addChildren([
   indexRoute,
-  TanStackQueryDemo(rootRoute),
   FormSimpleDemo(rootRoute),
   FormAddressDemo(rootRoute),
+  TanStackQueryDemo(rootRoute),
+  TableDemo(rootRoute),
 ])
 
 const TanStackQueryProviderContext = TanStackQueryProvider.getContext()
