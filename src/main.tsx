@@ -12,6 +12,7 @@ import FormSimpleDemo from './routes/demo.form.simple.tsx'
 import FormAddressDemo from './routes/demo.form.address.tsx'
 import TanStackQueryDemo from './routes/demo.tanstack-query.tsx'
 import TableDemo from './routes/demo.table.tsx'
+import Work from './routes/work.tsx'
 
 import Header from './components/Header'
 
@@ -44,6 +45,7 @@ const routeTree = rootRoute.addChildren([
   FormAddressDemo(rootRoute),
   TanStackQueryDemo(rootRoute),
   TableDemo(rootRoute),
+  Work(rootRoute),
 ])
 
 const TanStackQueryProviderContext = TanStackQueryProvider.getContext()
